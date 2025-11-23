@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>تحديد مكان الحافلة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<!-- ربط CSS -->
+<link rel="stylesheet" href="./style.css" />
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<div id="welcome">
+    <h2>🚍 طوبيس ورزازات</h2>
+    <h1>best MTU</h1>
+    <button id="completeBtn" onclick="showUserForm()">اكمل</button>
+    <p>you can call me in wat if you want some information</p>
+</div>
+
+<div id="userInfo">
+    <h1>أدخل اسمك</h1>
+    <input type="text" id="username" placeholder="اسمك هنا">
+    <h1>أدخل عمرك</h1>
+    <input type="number" id="age" placeholder="عمرك هنا">
+    <h1>اختر جنسك</h1>
+    <select id="gender">
+        <option value="ذكر">ذكر</option>
+        <option value="أنثى">أنثى</option>
+    </select>
+
+    <h1>Do you play football?</h1>
+    <select id="playsFootball">
+        <option value="نعم">نعم</option>
+        <option value="لا">لا</option>
+    </select>
+
+    <h1>Team</h1>
+    <select id="team">
+        <option value="رجاوي">رجاوي</option>
+        <option value="ودادي">ودادي</option>
+    </select>
+
+    <button onclick="startApp()">دخول</button>
+</div>
+
+<div id="mainWrapper">
+    <div id="map"></div>
+
+    <div class="sidebar">
+        <div class="box" onclick="selectBox(this,'aitkdidf')"><div class="text">🚍 أيت كضيف</div></div>
+        <div class="box" onclick="selectBox(this,'fpo')"><div class="text">🚍 FPO OURZAZTE</div></div>
+        <div class="box" onclick="selectBox(this,'est')"><div class="text">🚍 EST</div></div>
+        <div class="box" onclick="selectBox(this,'tamasint')"><div class="text">🚍 تماسينت</div></div>
+        <div class="box" onclick="selectBox(this,'tabount')"><div class="text">🚍 تابونت</div></div>
+    </div>
+</div>
+
+<div class="floating-buttons">
+    <a class="whatsapp" href="https://wa.me/212779985378" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <a class="instagram" href="https://www.instagram.com/bilal.talout.33/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+</div>
+
+<div class="messageOverlay" id="messageOverlay">نتا أحسن رجاوي</div>
+
+<!-- ربط السكريبت -->
+<script src="./script.js"></script>
+
+</body>
+</html>
